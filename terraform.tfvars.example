@@ -1,0 +1,17 @@
+# AWS region
+aws_region = "us-east-1"
+
+# VPC and subnets
+vpc_cidr = "10.0.0.0/16"
+public_subnet_cidrs = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidr = "10.0.3.0/24"
+
+# EC2 configuration
+ec2_instance_type = "t2.micro"
+ec2_key_pair_name = ""  # Optional: existing EC2 key pair name
+
+# RDS configuration
+rds_instance_class = "db.t3.micro"
+rds_db_name = "mydb"
+rds_username = "admin"
+rds_password = "your-secure-password-here"
